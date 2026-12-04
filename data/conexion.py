@@ -1,7 +1,10 @@
 import logging
 import os
-
 import oracledb
+
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Codigo de Oracle cuando se repite un valor UNIQUE (ORA-00001)
 CODIGO_DATO_REPETIDO = 1
